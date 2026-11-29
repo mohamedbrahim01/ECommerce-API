@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Domain layer: entities, enums, repository abstractions and domain exceptions. No external dependencies. -->
+</Project>
